@@ -1,4 +1,6 @@
-## Setup MongoDB as default logs support.
+## Setup Default Log
+
+Include MongoDB as default logs support.
 
 ```javascript
 
