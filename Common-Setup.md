@@ -23,7 +23,7 @@ Include Mongodb and daily rotation files as supports.
 ```javascript
 var dailyRotate    = require('winston-daily-rotate-file');
 
-nwLogger.define('requests', {
+nwLogger.define('requestLogger', {
   level:        'info',
   transports: [
     nwLogger.transport(winston.transports.MongoDB, {
