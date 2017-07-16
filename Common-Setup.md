@@ -10,6 +10,14 @@ nwLogger.transports.push(
     collection: 'logs',
   })
 );
+```
+
+### Setup Requests Log
+
+Include Mongodb and daily rotation files as supports.
+
+```javascript
+var dailyRotate    = require('winston-daily-rotate-file');
 
 nwLogger.define('requests', {
   level:        'info',
@@ -17,6 +25,12 @@ nwLogger.define('requests', {
     nwLogger.transport(winston.transports.MongoDB, {
       db:         mongoose.connections[0].db,
       collection: 'logs.requests',
+    }),
+    nwLogger.transport(winston.transports.DailyRotateFile, {
+      filename:     './nodeswork-container.log',
+      datePattern:  'yyyy-MM-dd.',
+      json:         false,
+      prepend:      true,
     }),
   ],
 });
