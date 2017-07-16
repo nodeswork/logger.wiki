@@ -1,3 +1,5 @@
+## Setup MongoDB as default logs support.
+
 ```javascript
 
 var winstonMongoDB = require('winston-mongodb');
@@ -12,7 +14,7 @@ nwLogger.transports.push(
 );
 ```
 
-### Setup Requests Log
+## Setup Requests Log
 
 Include Mongodb and daily rotation files as supports.
 
