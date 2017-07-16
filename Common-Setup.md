@@ -10,4 +10,13 @@ nwLogger.transports.push(
   })
 );
 
+nwLogger.define('requests', {
+  transports: [
+    nwLogger.transport(winston.transports.MongoDB, {
+    db:         mongoose.connections[0].db,
+    collection: 'logs.requests',
+  }),
+  ],
+});
+
 ```
