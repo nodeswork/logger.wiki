@@ -31,7 +31,7 @@ nwLogger.define('requestLogger', {
       collection: 'logs.requests',
     }),
     nwLogger.transport(winston.transports.DailyRotateFile, {
-      filename:     './nodeswork-container.log',
+      filename:     './requests.log',
       datePattern:  'yyyy-MM-dd.',
       json:         false,
       prepend:      true,
